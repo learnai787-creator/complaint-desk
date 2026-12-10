@@ -1,5 +1,4 @@
 from typing import Literal
-
 from pydantic import BaseModel, Field
 
 class Complaint(BaseModel):
@@ -12,5 +11,3 @@ class Triage(BaseModel):
     category: Literal["Card", "Loan", "Account", "Digital"]
     urgency: Literal["low", "medium", "high"]
     reason: str = Field(min_length=3, max_length=200)
-    
-                      
